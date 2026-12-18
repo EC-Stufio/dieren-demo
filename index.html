@@ -726,6 +726,11 @@ const BEDRIJVEN = {
   avonturia: { naam: 'Avonturia', kleur: '#85442d' },
   petsonline: { naam: 'Petsonline', kleur: '#551b6e' },
   petfactor: { naam: 'Petfactor', kleur: '#4d5244' },
+  voormijndier: { naam: 'VoorMijnDier', kleur: '#2b6cb8' },
+  brokkentopper: { naam: 'Brokkentopper', kleur: '#404f35' },
+  petduka: { naam: 'Petduka', kleur: '#5a8a2b' },
+  milo: { naam: 'Milo', kleur: '#0f3029' },
+  dierenwinkelxl: { naam: 'DierenwinkelXL', kleur: '#5f8a0b' },
 };
 const KORT = Object.fromEntries(Object.entries(BEDRIJVEN).map(([k, b]) => [k, b.naam]));
 const kort = [...params.keys()].find((key) => !['bedrijf', 'kleur', 't', 'v'].includes(key) && params.get(key) === '');
